@@ -1,0 +1,47 @@
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  width: 90%;
+  height:30vh;
+  margin: 0 auto;
+  gap: 1rem;
+}
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+.one {
+  background-color: red;
+  grid-row: 1/4;
+}
+.two {
+  background-color: green;
+  grid-column: 2/4;
+}
+.three{
+  background-color: red;
+}
+.four {
+  background-color: yellow;
+}
+.five {
+  background-color: red;
+}
+.six {
+  background-color: red;
+
+}
+.seven {
+  background-color: yellow;
+}
+.eight {
+  background-color: green;
+  grid-column: 4/5;  
+  grid-row: 2/4;
+}
